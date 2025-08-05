@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Reflection;
@@ -17,11 +18,11 @@ namespace TBDT.Forms
         VS_NetworkManager netManager;
 
         //Flag controls
-        bool isShooting;        
+        bool isShooting;
         bool isEditExCondition;
 
         //Crew setup
-        public string savedCrewSetup;        
+        public string savedCrewSetup;
         public List<VS_User> crCrewSetupEx;
         public int crTeacherId;
 
@@ -36,8 +37,8 @@ namespace TBDT.Forms
         public VS_Main()
         {
             InitializeComponent();
-            
-            LoadData();            
+
+            LoadData();
             ConnectTo3D();
         }
 
@@ -172,7 +173,7 @@ namespace TBDT.Forms
         {
             LoadGrdDSBB();
         }
-        
+
         private void leftMid_grdDSBB_SelectionChanged(object sender, EventArgs e)
         {
             GetSelectedBB();
@@ -217,7 +218,7 @@ namespace TBDT.Forms
                     GetSelectedBB();
                 }
             }
-            
+
             UpdateUI();
         }
 
@@ -227,7 +228,7 @@ namespace TBDT.Forms
             int count = rightTop_layoutDieuKienBB.Controls.Count;
             for (int i = 0; i < count - 1; i++)
                 ((VS_DieuKienBia)rightTop_layoutDieuKienBB.Controls[i]).ResetData();
-            
+
             ((VS_DieuKienBB)rightTop_layoutDieuKienBB.Controls[count - 1]).ResetData();
 
             isEditExCondition = false;
@@ -238,6 +239,15 @@ namespace TBDT.Forms
         {
             var userForm = new VS_UserManager();
             userForm.ShowDialog();
+            Debug.WriteLine("ClickHV");
+
+        }
+
+        private void leftbot_btngv_Click(object sender, EventArgs e)
+        {
+            var userForm = new VS_UserManager();
+            userForm.ShowDialog();
+            Debug.WriteLine("ClickGV");
         }
 
         private void leftBot_btnCrewSetup_Click(object sender, EventArgs e)
@@ -258,7 +268,8 @@ namespace TBDT.Forms
         {
             if (leftBot_lblConnect.InvokeRequired)
             {
-                leftBot_lblConnect.Invoke(new System.Windows.Forms.MethodInvoker(delegate () {
+                leftBot_lblConnect.Invoke(new System.Windows.Forms.MethodInvoker(delegate ()
+                {
 
                     leftBot_lblConnect.Text = isConnected ? "Đã kết nối" : "Chưa kết nối";
                     leftBot_lblConnect.ForeColor = isConnected ? Color.Green : Color.Red;
@@ -279,8 +290,8 @@ namespace TBDT.Forms
 
         public bool PreviewOrStartBB(VS_CommandType command)
         {
-            if (command != VS_CommandType.Preview && 
-                command != VS_CommandType.Start && 
+            if (command != VS_CommandType.Preview &&
+                command != VS_CommandType.Start &&
                 command != VS_CommandType.SetupCrew) return false;
 
             if (crSelectedEx != null)
@@ -444,7 +455,7 @@ namespace TBDT.Forms
             string typeName = crShootingEx.DisplayType == (int)VS_BBDisplayType.ByTarget ? "TBDT.Forms.VS_HABBByTarget" : "TBDT.Forms.VS_HABBByGun";
             Assembly entryAssembly = Assembly.GetEntryAssembly();
             Type type = Type.GetType(typeName);
-            
+
             var data = new VS_HABBFormData(
                     string.Format("{0} {1}", ((VS_LoaiSung)leftTop_cboLoaiSung.SelectedItem).Name, crShootingEx.TenBB),
                     crSelectedEx,
@@ -480,7 +491,7 @@ namespace TBDT.Forms
 
                 //dkbb btns
                 rightBot_btnEditDKBB.Text = "Cập nhật";
-                rightBot_btnCancelDKBB.Enabled = true;                
+                rightBot_btnCancelDKBB.Enabled = true;
 
                 //other sections
                 leftTop_cboLoaiSung.Enabled = false;
@@ -495,7 +506,7 @@ namespace TBDT.Forms
 
                 //dkbb btns
                 rightBot_btnEditDKBB.Text = "Sửa điều kiện";
-                rightBot_btnCancelDKBB.Enabled = false;                
+                rightBot_btnCancelDKBB.Enabled = false;
 
                 //other sections
                 leftTop_cboLoaiSung.Enabled = true;
@@ -512,7 +523,7 @@ namespace TBDT.Forms
 
             var msg = string.Empty;
             //lay data dk bia
-            var lstTgAnHien = new List<string>();            
+            var lstTgAnHien = new List<string>();
             for (int i = 0; i < count - 1; i++)
             {
                 var dkBia = (VS_DieuKienBia)rightTop_layoutDieuKienBB.Controls[i];
@@ -586,6 +597,7 @@ namespace TBDT.Forms
 
         #endregion
 
-        
+
+      
     }
 }

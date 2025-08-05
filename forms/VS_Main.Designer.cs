@@ -67,6 +67,7 @@
             leftBot_lblConnect = new Label();
             leftBot_gbOtherFunctions = new GroupBox();
             leftBot_layoutOtherFunctions = new TableLayoutPanel();
+            leftbot_btngv = new Button();
             leftBot_btnUser = new Button();
             leftBot_btnCrewSetup = new Button();
             leftBot_btnSearch = new Button();
@@ -85,7 +86,6 @@
             rightBot_layoutBtnsDKBB = new TableLayoutPanel();
             rightBot_btnEditDKBB = new Button();
             rightBot_btnCancelDKBB = new Button();
-            button1 = new Button();
             layoutMain.SuspendLayout();
             layoutLeft.SuspendLayout();
             leftTop_gbLoaiSung.SuspendLayout();
@@ -464,7 +464,7 @@
             // 
             leftBot_layoutOtherFunctions.ColumnCount = 1;
             leftBot_layoutOtherFunctions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
-            leftBot_layoutOtherFunctions.Controls.Add(button1, 0, 0);
+            leftBot_layoutOtherFunctions.Controls.Add(leftbot_btngv, 0, 0);
             leftBot_layoutOtherFunctions.Controls.Add(leftBot_btnUser, 0, 1);
             leftBot_layoutOtherFunctions.Controls.Add(leftBot_btnCrewSetup, 0, 2);
             leftBot_layoutOtherFunctions.Controls.Add(leftBot_btnSearch, 0, 3);
@@ -480,17 +480,32 @@
             leftBot_layoutOtherFunctions.Size = new Size(268, 260);
             leftBot_layoutOtherFunctions.TabIndex = 0;
             // 
+            // leftbot_btngv
+            // 
+            leftbot_btngv.Dock = DockStyle.Fill;
+            leftbot_btngv.Font = new Font("Microsoft Sans Serif", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            leftbot_btngv.Image = MyResource.user_group_1;
+            leftbot_btngv.Location = new Point(12, 12);
+            leftbot_btngv.Margin = new Padding(12);
+            leftbot_btngv.Name = "leftbot_btngv";
+            leftbot_btngv.Size = new Size(244, 41);
+            leftbot_btngv.TabIndex = 3;
+            leftbot_btngv.Text = "Quản lý giáo vụ";
+            leftbot_btngv.TextImageRelation = TextImageRelation.ImageBeforeText;
+            leftbot_btngv.UseVisualStyleBackColor = true;
+            leftbot_btngv.Click += leftbot_btngv_Click;
+            // 
             // leftBot_btnUser
             // 
             leftBot_btnUser.Dock = DockStyle.Fill;
             leftBot_btnUser.Font = new Font("Microsoft Sans Serif", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
             leftBot_btnUser.Image = MyResource.user_group_1;
             leftBot_btnUser.Location = new Point(12, 77);
-            leftBot_btnUser.Margin = new Padding(12, 12, 12, 12);
+            leftBot_btnUser.Margin = new Padding(12);
             leftBot_btnUser.Name = "leftBot_btnUser";
             leftBot_btnUser.Size = new Size(244, 41);
             leftBot_btnUser.TabIndex = 0;
-            leftBot_btnUser.Text = "Quản lý người dùng";
+            leftBot_btnUser.Text = "Quản lý học viên";
             leftBot_btnUser.TextImageRelation = TextImageRelation.ImageBeforeText;
             leftBot_btnUser.UseVisualStyleBackColor = true;
             leftBot_btnUser.Click += leftBot_btnUser_Click;
@@ -502,7 +517,7 @@
             leftBot_btnCrewSetup.Font = new Font("Microsoft Sans Serif", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
             leftBot_btnCrewSetup.Image = (Image)resources.GetObject("leftBot_btnCrewSetup.Image");
             leftBot_btnCrewSetup.Location = new Point(12, 142);
-            leftBot_btnCrewSetup.Margin = new Padding(12, 12, 12, 12);
+            leftBot_btnCrewSetup.Margin = new Padding(12);
             leftBot_btnCrewSetup.Name = "leftBot_btnCrewSetup";
             leftBot_btnCrewSetup.Size = new Size(244, 41);
             leftBot_btnCrewSetup.TabIndex = 1;
@@ -517,7 +532,7 @@
             leftBot_btnSearch.Font = new Font("Microsoft Sans Serif", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
             leftBot_btnSearch.Image = (Image)resources.GetObject("leftBot_btnSearch.Image");
             leftBot_btnSearch.Location = new Point(12, 207);
-            leftBot_btnSearch.Margin = new Padding(12, 12, 12, 12);
+            leftBot_btnSearch.Margin = new Padding(12);
             leftBot_btnSearch.Name = "leftBot_btnSearch";
             leftBot_btnSearch.Size = new Size(244, 41);
             leftBot_btnSearch.TabIndex = 2;
@@ -602,7 +617,7 @@
             midBot_btnStop.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             midBot_btnStop.Image = (Image)resources.GetObject("midBot_btnStop.Image");
             midBot_btnStop.Location = new Point(531, 12);
-            midBot_btnStop.Margin = new Padding(12, 12, 12, 12);
+            midBot_btnStop.Margin = new Padding(12);
             midBot_btnStop.Name = "midBot_btnStop";
             midBot_btnStop.Size = new Size(151, 150);
             midBot_btnStop.TabIndex = 2;
@@ -633,7 +648,7 @@
             midBot_btnStart.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             midBot_btnStart.Image = (Image)resources.GetObject("midBot_btnStart.Image");
             midBot_btnStart.Location = new Point(12, 12);
-            midBot_btnStart.Margin = new Padding(12, 12, 12, 12);
+            midBot_btnStart.Margin = new Padding(12);
             midBot_btnStart.Name = "midBot_btnStart";
             midBot_btnStart.Size = new Size(151, 150);
             midBot_btnStart.TabIndex = 0;
@@ -743,20 +758,6 @@
             rightBot_btnCancelDKBB.UseVisualStyleBackColor = true;
             rightBot_btnCancelDKBB.Click += rightBot_btnCancelDKBB_Click;
             // 
-            // button1
-            // 
-            button1.Dock = DockStyle.Fill;
-            button1.Font = new Font("Microsoft Sans Serif", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Image = MyResource.user_group_1;
-            button1.Location = new Point(12, 12);
-            button1.Margin = new Padding(12);
-            button1.Name = "button1";
-            button1.Size = new Size(244, 41);
-            button1.TabIndex = 3;
-            button1.Text = "Quản lý người dùng";
-            button1.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button1.UseVisualStyleBackColor = true;
-            // 
             // VS_Main
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -850,6 +851,6 @@
         private System.Windows.Forms.Button leftBot_btnUser;
         private System.Windows.Forms.Button leftBot_btnCrewSetup;
         private System.Windows.Forms.Button leftBot_btnSearch;
-        private Button button1;
+        private Button leftbot_btngv;
     }
 }

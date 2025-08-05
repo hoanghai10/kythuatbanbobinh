@@ -3,7 +3,15 @@
   "WorkspaceRootPath": "D:\\TBDT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|D:\\TBDT\\forms\\vs_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|D:\\TBDT\\forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|solutionrelative:forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|d:\\tbdt\\forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|solutionrelative:forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|d:\\tbdt\\forms\\vs_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|solutionrelative:forms\\vs_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -11,12 +19,8 @@
       "RelativeMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|solutionrelative:forms\\vs_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|d:\\tbdt\\forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|solutionrelative:forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|D:\\TBDT\\forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EC545C1E-7B39-415E-A630-065B92A74808}|TBDT.csproj|solutionrelative:forms\\vs_usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\TBDT\\obj\\Debug\\net8.0-windows\\TBDT.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0-windows\\TBDT.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +30,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
+              "Title": "TBDT.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\TBDT\\obj\\Debug\\net8.0-windows\\TBDT.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0-windows\\TBDT.AssemblyInfo.cs",
+              "ToolTip": "D:\\TBDT\\obj\\Debug\\net8.0-windows\\TBDT.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0-windows\\TBDT.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:44:12.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "VS_UserManager.cs",
               "DocumentMoniker": "D:\\TBDT\\forms\\VS_UserManager.cs",
               "RelativeDocumentMoniker": "forms\\VS_UserManager.cs",
@@ -43,30 +60,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "VS_UserManager.cs [Design]",
               "DocumentMoniker": "D:\\TBDT\\forms\\VS_UserManager.cs",
               "RelativeDocumentMoniker": "forms\\VS_UserManager.cs",
-              "ToolTip": "C:\\Users\\TecApro\\source\\repos\\TBDT\\forms\\VS_UserManager.cs [Design]",
+              "ToolTip": "D:\\TBDT\\forms\\VS_UserManager.cs [Design]",
+              "RelativeToolTip": "forms\\VS_UserManager.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-05T08:06:30.398Z"
+              "WhenOpened": "2025-08-05T08:06:30.398Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "VS_Main.cs",
               "DocumentMoniker": "D:\\TBDT\\forms\\VS_Main.cs",
               "RelativeDocumentMoniker": "forms\\VS_Main.cs",
               "ToolTip": "D:\\TBDT\\forms\\VS_Main.cs",
               "RelativeToolTip": "forms\\VS_Main.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-05T03:51:42.6Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "VS_Main.cs [Design]",
               "DocumentMoniker": "D:\\TBDT\\forms\\VS_Main.cs",
               "RelativeDocumentMoniker": "forms\\VS_Main.cs",

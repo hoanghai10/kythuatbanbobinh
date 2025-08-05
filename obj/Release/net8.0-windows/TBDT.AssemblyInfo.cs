@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TBDT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2ec17a707e7889d9c72d3fba2c0c9ab3b4e4057b")]
 [assembly: System.Reflection.AssemblyProductAttribute("TBDT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TBDT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
