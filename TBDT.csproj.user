@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="forms\UserControls\VS_DieuKienBB.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="forms\UserControls\VS_DieuKienBia.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="forms\VS_CrewSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_HABBByGun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_HABBByTarget.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_PrintPreview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_UserAddEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\VS_UserManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
